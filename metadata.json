@@ -1,0 +1,7 @@
+{
+  "name": "SuperPrompt Wizard",
+  "description": "An interactive AI tool that transforms simple user prompts into highly effective 'super prompts' through a guided Q&A process using Gemini's advanced reasoning.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
